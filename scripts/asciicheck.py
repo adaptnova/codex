@@ -4,6 +4,8 @@ import argparse
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 """
 Utility script that takes a list of files and returns non-zero if any of them
 contain non-ASCII characters other than those in the allowed list.
